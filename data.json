@@ -116,18 +116,6 @@
           "passCount": 1,
           "monthPass": false
         },
-        "Kevin David": {
-          "name": "Kevin David",
-          "avgDev": 0.83,
-          "jobs": 1,
-          "rec": 1,
-          "drv": null,
-          "devPass": false,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 0,
-          "monthPass": false
-        },
         "Ray Dejesus": {
           "name": "Ray Dejesus",
           "avgDev": -0.31941176470588234,
@@ -246,18 +234,6 @@
           "passCount": 1,
           "monthPass": false
         },
-        "Kevin David": {
-          "name": "Kevin David",
-          "avgDev": -0.25,
-          "jobs": 2,
-          "rec": 9,
-          "drv": null,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 1,
-          "monthPass": false
-        },
         "Ray Dejesus": {
           "name": "Ray Dejesus",
           "avgDev": -2.413,
@@ -320,18 +296,6 @@
           "devPass": false,
           "recPass": true,
           "drvPass": false,
-          "passCount": 1,
-          "monthPass": false
-        },
-        "Kevin David": {
-          "name": "Kevin David",
-          "avgDev": -4,
-          "jobs": 1,
-          "rec": null,
-          "drv": null,
-          "devPass": true,
-          "recPass": null,
-          "drvPass": null,
           "passCount": 1,
           "monthPass": false
         },
@@ -653,7 +617,7 @@
       }
     }
   },
-  "updatedAt": "2026-10-29T16:51:10.528Z",
+  "updatedAt": "2026-10-29T16:51:16.795Z",
   "roster": {
     "Chad Tomaseck": "1st Year Apprentice",
     "Christopher Primamore": "3rd Year Apprentice",
@@ -672,7 +636,6 @@
     "David Sztuba": true,
     "Dennis Arana": true,
     "Kevin Burke": true,
-    "Kevin David": false,
     "Rashan Dennis": true,
     "Ray Dejesus": true
   }
