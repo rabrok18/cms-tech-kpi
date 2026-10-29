@@ -62,18 +62,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": null,
-          "jobs": 0,
-          "rec": 0,
-          "drv": null,
-          "devPass": null,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 0,
-          "monthPass": false
         }
       }
     },
@@ -151,18 +139,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": null,
-          "jobs": 0,
-          "rec": 0,
-          "drv": null,
-          "devPass": null,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 0,
-          "monthPass": false
         }
       }
     },
@@ -293,18 +269,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": 0.6266666666666666,
-          "jobs": 6,
-          "rec": 4,
-          "drv": null,
-          "devPass": false,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 0,
-          "monthPass": false
         }
       }
     },
@@ -382,18 +346,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": -1,
-          "jobs": 4,
-          "rec": 1,
-          "drv": null,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": null,
-          "passCount": 1,
-          "monthPass": false
         }
       }
     },
@@ -459,18 +411,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": 0.5066666666666667,
-          "jobs": 3,
-          "rec": null,
-          "drv": 79,
-          "devPass": false,
-          "recPass": null,
-          "drvPass": true,
-          "passCount": 1,
-          "monthPass": false
         },
         "Daniel O'Keefe": {
           "name": "Daniel O'Keefe",
@@ -583,18 +523,6 @@
           "recPass": false,
           "drvPass": true,
           "passCount": 1,
-          "monthPass": false
-        },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": 0.8183333333333334,
-          "jobs": 6,
-          "rec": 4,
-          "drv": 71,
-          "devPass": false,
-          "recPass": false,
-          "drvPass": false,
-          "passCount": 0,
           "monthPass": false
         },
         "Dennis Arana": {
@@ -710,18 +638,6 @@
           "passCount": 2,
           "monthPass": true
         },
-        "Stephen Handrik": {
-          "name": "Stephen Handrik",
-          "avgDev": -2.8466666666666662,
-          "jobs": 6,
-          "rec": 1,
-          "drv": 81,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 2,
-          "monthPass": true
-        },
         "Daniel OKeefe": {
           "name": "Daniel OKeefe",
           "avgDev": null,
@@ -737,7 +653,7 @@
       }
     }
   },
-  "updatedAt": "2026-10-22T15:33:30.000Z",
+  "updatedAt": "2026-10-29T16:51:10.528Z",
   "roster": {
     "Chad Tomaseck": "1st Year Apprentice",
     "Christopher Primamore": "3rd Year Apprentice",
@@ -746,8 +662,7 @@
     "Dennis Arana": "Journeyman",
     "Kevin Burke": "Journeyman",
     "Rashan Dennis": "Journeyman",
-    "Ray Dejesus": "Journeyman",
-    "Stephen Handrik": "Other / Not Participating"
+    "Ray Dejesus": "Journeyman"
   },
   "active": {
     "Chad Tomaseck": true,
@@ -759,7 +674,6 @@
     "Kevin Burke": true,
     "Kevin David": false,
     "Rashan Dennis": true,
-    "Ray Dejesus": true,
-    "Stephen Handrik": false
+    "Ray Dejesus": true
   }
 }
