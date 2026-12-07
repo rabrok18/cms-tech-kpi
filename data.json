@@ -15,18 +15,6 @@
           "passCount": 1,
           "monthPass": false
         },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -0.2677777777777778,
-          "jobs": 9,
-          "rec": 18,
-          "drv": 76,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 2,
-          "monthPass": true
-        },
         "David Sztuba": {
           "name": "David Sztuba",
           "avgDev": -2.3666666666666667,
@@ -79,18 +67,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": 1.87,
-          "jobs": 2,
-          "rec": 6,
-          "drv": 80,
-          "devPass": false,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 1,
-          "monthPass": false
         },
         "David Sztuba": {
           "name": "David Sztuba",
@@ -198,18 +174,6 @@
           "passCount": 1,
           "monthPass": false
         },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -0.3666666666666667,
-          "jobs": 6,
-          "rec": 9,
-          "drv": 81,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 2,
-          "monthPass": true
-        },
         "David Sztuba": {
           "name": "David Sztuba",
           "avgDev": -1.3404347826086955,
@@ -257,18 +221,6 @@
           "jobs": 4,
           "rec": 2,
           "drv": 76,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 2,
-          "monthPass": true
-        },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -0.755,
-          "jobs": 4,
-          "rec": 11,
-          "drv": 77,
           "devPass": true,
           "recPass": false,
           "drvPass": true,
@@ -327,18 +279,6 @@
           "drvPass": false,
           "passCount": 1,
           "monthPass": false
-        },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -0.69,
-          "jobs": 1,
-          "rec": 12,
-          "drv": 77,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": true,
-          "passCount": 2,
-          "monthPass": true
         },
         "David Sztuba": {
           "name": "David Sztuba",
@@ -415,18 +355,6 @@
           "recPass": null,
           "drvPass": false,
           "passCount": 0,
-          "monthPass": false
-        },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -1.163,
-          "jobs": 10,
-          "rec": 10,
-          "drv": 73,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": false,
-          "passCount": 1,
           "monthPass": false
         },
         "Daniel O'Keefe": {
@@ -517,18 +445,6 @@
           "drvPass": true,
           "passCount": 2,
           "monthPass": true
-        },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -0.05,
-          "jobs": 2,
-          "rec": 17,
-          "drv": 74,
-          "devPass": true,
-          "recPass": false,
-          "drvPass": false,
-          "passCount": 1,
-          "monthPass": false
         },
         "Daniel O'Keefe": {
           "name": "Daniel O'Keefe",
@@ -656,18 +572,6 @@
           "passCount": 1,
           "monthPass": false
         },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -1.4430444444444437,
-          "jobs": 9,
-          "rec": 31,
-          "drv": 73,
-          "devPass": true,
-          "recPass": true,
-          "drvPass": false,
-          "passCount": 2,
-          "monthPass": true
-        },
         "Daniel O'Keefe": {
           "name": "Daniel O'Keefe",
           "avgDev": -0.3077333333333338,
@@ -758,18 +662,6 @@
           "passCount": 2,
           "monthPass": true
         },
-        "Christopher Primamore": {
-          "name": "Christopher Primamore",
-          "avgDev": -1.4179178571428577,
-          "jobs": 14,
-          "rec": 33,
-          "drv": 72,
-          "devPass": true,
-          "recPass": true,
-          "drvPass": false,
-          "passCount": 2,
-          "monthPass": true
-        },
         "Daniel O'Keefe": {
           "name": "Daniel O'Keefe",
           "avgDev": -4.3261899999999995,
@@ -809,10 +701,9 @@
       }
     }
   },
-  "updatedAt": "2026-11-03T13:58:05.720Z",
+  "updatedAt": "2026-12-07T19:13:42.207Z",
   "roster": {
     "Chad Tomaseck": "1st Year Apprentice",
-    "Christopher Primamore": "4th Year Apprentice",
     "Daniel O'Keefe": "5th Year Apprentice",
     "David Sztuba": "4th Year Apprentice",
     "Dennis Arana": "Journeyman",
@@ -822,7 +713,6 @@
   },
   "active": {
     "Chad Tomaseck": true,
-    "Christopher Primamore": true,
     "Daniel O'Keefe": true,
     "David Sztuba": true,
     "Dennis Arana": true,
