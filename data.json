@@ -787,11 +787,35 @@
           "drvPass": null,
           "passCount": 0,
           "monthPass": false
+        },
+        "Brian Szczepanski": {
+          "name": "Brian Szczepanski",
+          "avgDev": -1.1666666666666667,
+          "jobs": 6,
+          "rec": 4,
+          "drv": 78,
+          "devPass": true,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 2,
+          "monthPass": true
+        },
+        "Thomas Vitale": {
+          "name": "Thomas Vitale",
+          "avgDev": 0.75,
+          "jobs": 18,
+          "rec": 16,
+          "drv": null,
+          "devPass": false,
+          "recPass": false,
+          "drvPass": null,
+          "passCount": 0,
+          "monthPass": false
         }
       }
     }
   },
-  "updatedAt": "2026-12-07T19:45:00.000Z",
+  "updatedAt": "2026-12-07T20:00:00.000Z",
   "roster": {
     "Chad Tomaseck": "1st Year Apprentice",
     "Daniel O'Keefe": "5th Year Apprentice",
@@ -799,7 +823,9 @@
     "Dennis Arana": "Journeyman",
     "Kevin Burke": "Journeyman",
     "Rashan Dennis": "Journeyman",
-    "Ray Dejesus": "Journeyman"
+    "Ray Dejesus": "Journeyman",
+    "Brian Szczepanski": "Journeyman",
+    "Thomas Vitale": "Journeyman"
   },
   "active": {
     "Chad Tomaseck": true,
@@ -808,7 +834,9 @@
     "Dennis Arana": true,
     "Kevin Burke": true,
     "Rashan Dennis": true,
-    "Ray Dejesus": true
+    "Ray Dejesus": true,
+    "Brian Szczepanski": true,
+    "Thomas Vitale": true
   },
   "aliases": {
     "Daniel OKeefe": "Daniel O'Keefe",
