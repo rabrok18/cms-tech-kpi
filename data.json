@@ -699,9 +699,99 @@
           "monthPass": true
         }
       }
+    },
+    "Nov 2026": {
+      "month": "Nov 2026",
+      "source": "ServiceTitan",
+      "techs": {
+        "Chad Tomaseck": {
+          "name": "Chad Tomaseck",
+          "avgDev": 0.5,
+          "jobs": 4,
+          "rec": 0,
+          "drv": 76,
+          "devPass": false,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 1,
+          "monthPass": false
+        },
+        "Daniel O'Keefe": {
+          "name": "Daniel O'Keefe",
+          "avgDev": 0.0,
+          "jobs": 15,
+          "rec": 5,
+          "drv": 91,
+          "devPass": true,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 2,
+          "monthPass": true
+        },
+        "David Sztuba": {
+          "name": "David Sztuba",
+          "avgDev": -0.7142857142857143,
+          "jobs": 14,
+          "rec": 11,
+          "drv": 92,
+          "devPass": true,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 2,
+          "monthPass": true
+        },
+        "Dennis Arana": {
+          "name": "Dennis Arana",
+          "avgDev": -0.6724137931034483,
+          "jobs": 29,
+          "rec": 19,
+          "drv": 92,
+          "devPass": true,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 2,
+          "monthPass": true
+        },
+        "Kevin Burke": {
+          "name": "Kevin Burke",
+          "avgDev": 0.5833333333333334,
+          "jobs": 6,
+          "rec": 3,
+          "drv": 89,
+          "devPass": false,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 1,
+          "monthPass": false
+        },
+        "Rashan Dennis": {
+          "name": "Rashan Dennis",
+          "avgDev": 0.6666666666666666,
+          "jobs": 3,
+          "rec": 0,
+          "drv": 76,
+          "devPass": false,
+          "recPass": false,
+          "drvPass": true,
+          "passCount": 1,
+          "monthPass": false
+        },
+        "Ray Dejesus": {
+          "name": "Ray Dejesus",
+          "avgDev": 0.5,
+          "jobs": 2,
+          "rec": 0,
+          "drv": null,
+          "devPass": false,
+          "recPass": false,
+          "drvPass": null,
+          "passCount": 0,
+          "monthPass": false
+        }
+      }
     }
   },
-  "updatedAt": "2026-12-07T19:13:42.207Z",
+  "updatedAt": "2026-12-07T19:45:00.000Z",
   "roster": {
     "Chad Tomaseck": "1st Year Apprentice",
     "Daniel O'Keefe": "5th Year Apprentice",
